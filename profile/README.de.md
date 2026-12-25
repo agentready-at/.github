@@ -20,7 +20,7 @@ Eine Familie sucht für zwei Nächte ein Zimmer in Salzburg. Es soll insgesamt h
 | Security | Stay secure. | Kann die Familie ein Angebot anfordern, ohne eine Buchung freizugeben? |
 | Measurability | Measure impact. | Kann das Hotel eine Suche, eine fehlgeschlagene Anfrage und eine bestätigte Buchung unterscheiden? |
 
-Das [Agent Readiness Framework, Version 1.0](https://agentready.at/framework/) ist unser öffentliches, herstellerunabhängiges Referenzmodell zur Beurteilung digitaler Angebote. Bei der Weiterentwicklung unterscheiden wir zwischen etablierten Standards, empirischen Befunden und experimentellen Ansätzen.
+Das [Agent Readiness Framework, Version 1.0](https://agentready.at/agent-readiness/) ist unser öffentliches, herstellerunabhängiges Referenzmodell zur Beurteilung digitaler Angebote. Bei der Weiterentwicklung unterscheiden wir zwischen etablierten Standards, empirischen Befunden und experimentellen Ansätzen.
 
 ## Werkzeuge und technische Beispiele
 

@@ -20,7 +20,7 @@ Consider a guest who asks an agent to find a family room in Salzburg for two nig
 | Security | Stay secure. | Can the guest request a quote without authorizing a booking? |
 | Measurability | Measure impact. | Can the hotel distinguish a search, a failed request and a confirmed reservation? |
 
-We publish the [Agent Readiness Framework, version 1.0](https://agentready.at/framework/) as a public, vendor-neutral reference model. It is our proposal for assessing digital services. We distinguish established standards, empirical findings and experimental approaches.
+We publish the [Agent Readiness Framework, version 1.0](https://agentready.at/agent-readiness/) as a public, vendor-neutral reference model. It is our proposal for assessing digital services. We distinguish established standards, empirical findings and experimental approaches.
 
 ## Tools and technical examples
 
