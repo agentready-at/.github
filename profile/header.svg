@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="196" viewBox="0 0 1200 196" role="img" aria-labelledby="title">
+  <title id="title">AgentReady Österreich — Agent-ready. Agent-secure.</title>
+  <rect width="1200" height="196" rx="14" fill="#081736"/>
+  <g transform="translate(48 42) scale(.28)">
+<path fill="#E30613" d="M0 158V135Q0 109 20 90L112 0L102 64H356A64 64 0 0 1 420 128V158Z M420 242V265Q420 291 400 310L308 400L318 336H64A64 64 0 0 1 0 272V242Z"/>
+<path fill="#fff" d="M0 158H420V242H0Z"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="202" y="94" fill="white" font-size="54" letter-spacing="-2" font-weight="700">AgentReady Österreich</text>
+    <text x="205" y="139" fill="#dbe5f6" font-size="29">Agent-ready. Agent-secure.</text>
+  </g>
+  <g stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="839" cy="94" r="13"/><path d="m849 104 12 12"/>
+    <path d="M898 112q-9-6-18-3V82q9-3 18 3 9-6 18-3v27q-9-3-18 3V85"/>
+    <path d="m941 79 32 16-14 3 10 14-7 5-10-15-6 12z"/>
+    <path d="M1020 78q7 6 16 6v11q0 12-16 21-16-9-16-21V84q9 0 16-6zM1013 96l5 5 9-10"/>
+    <path d="M1066 112h36M1071 103V94m13 9V81m13 22V87"/>
+  </g>
+</svg>
